@@ -1,7 +1,5 @@
 # List of 8 vulnerability dictionaries
 
-from unittest import result
-
 
 vulns = [
     {"cveID": "CVE-2024-0001", "vendorProject": "Microsoft", "product": "Windows"},
