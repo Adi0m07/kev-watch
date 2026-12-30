@@ -1,6 +1,7 @@
 def get(score):
     
     if score <0 or score > 10 :
+        return ("Invalid input. Please enter a number between 0 and 10.")
         return None 
 
     
@@ -12,7 +13,7 @@ def get(score):
         return "Medium"
     elif score < 9:
         return "High"                       
-    elif score  <10:
+    elif score  <=  10:
         return "Critical"
 
 def main():
