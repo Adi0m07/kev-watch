@@ -1,5 +1,8 @@
 # List of 8 vulnerability dictionaries
 
+from unittest import result
+
+
 vulns = [
     {"cveID": "CVE-2024-0001", "vendorProject": "Microsoft", "product": "Windows"},
     {"cveID": "CVE-2024-0002", "vendorProject": "Cisco", "product": "IOS"},
@@ -63,8 +66,14 @@ def main():
     print(unique_vendors(vulns))
 
     print("\nSearching for CVE:")
-    result = find_by_id(vulns, "CVE-2024-0003")
-    print(result)
+    cve_id = input("Enter CVE ID: ")
+
+    result = find_by_id(vulns, cve_id)
+
+    if result is not None:
+        print("Found:", result)
+    else:
+        print("CVE not found.")
 
 
 if __name__ == "__main__":

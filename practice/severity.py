@@ -2,7 +2,7 @@ def get(score):
     
     if score <0 or score > 10 :
         return ("Invalid input. Please enter a number between 0 and 10.")
-        return None 
+        
 
     
     elif score == 0:
