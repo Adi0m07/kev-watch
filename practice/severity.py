@@ -1,19 +1,34 @@
-while True:
-    score = input("enter score or type quit to exit:")
-    if score == "quit":
-        break
+def get(score):
+    
+    if score <0 or score > 10 :
+        return None 
 
-    y = float(score)
-    if y == 0:
-        print("None")
-    elif y > 0 and y <= 3.9:
-        print("Low")
-    elif y > 3.9 and y <= 6.9:
-        print("Medium")
-    elif y > 6.9 and y <= 8.9:
-        print("High")
-    elif y > 8.9 and y <= 10.0:
-        print("Critical")
-    else :
-        print("Invalid score")
-        
+    
+    elif score == 0:
+        return None
+    elif score < 4:
+        return "Low"
+    elif score < 7:
+        return "Medium"
+    elif score < 9:
+        return "High"                       
+    elif score  <10:
+        return "Critical"
+
+def main():
+    while True:
+      score = input("Score or 'quit': to exit: ")
+      if score.lower() == 'quit':
+          break
+      try:
+          y = float(score)
+      except ValueError:
+          print("Invalid input. Please enter a number between 0 and 10.")
+          continue
+      results = get(y)
+      print (results)
+      
+if __name__ == "__main__":
+    main() 
+              
+          
